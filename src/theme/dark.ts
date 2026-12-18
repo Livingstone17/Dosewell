@@ -1,0 +1,33 @@
+import type { ThemeColors } from './light';
+
+/** Dark theme. Text/background pairs meet WCAG AA (4.5:1) or better. */
+export const darkColors: ThemeColors = {
+  background: '#0B1412',
+  surface: '#13211E',
+  surfaceAlt: '#1B2D29',
+  text: '#F1F6F4',
+  textSecondary: '#B2C4BF',
+  border: '#2F4540',
+  borderStrong: '#6A837D',
+  primary: '#6FE3D4',
+  onPrimary: '#04211C',
+  primarySoft: '#10332E',
+  onPrimarySoft: '#A9F2E8',
+  success: '#7BE0A5',
+  successSoft: '#12351F',
+  onSuccessSoft: '#B4F3CE',
+  warning: '#F3BE6B',
+  warningSoft: '#3A2A0E',
+  onWarningSoft: '#FFDFA8',
+  danger: '#FFA39B',
+  dangerSoft: '#3D1815',
+  onDangerSoft: '#FFCDC8',
+  info: '#9AC9FF',
+  infoSoft: '#132941',
+  onInfoSoft: '#C6E0FF',
+  focus: '#6FE3D4',
+  disabled: '#33433F',
+  onDisabled: '#9AA9A5',
+  overlay: 'rgba(0, 0, 0, 0.65)',
+  shadow: '#000000',
+};
